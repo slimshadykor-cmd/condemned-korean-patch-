@@ -6,8 +6,12 @@ Xbox 360 · 한글화 **슬림쉐이디**
 
 | 사용 환경 | 다운로드 | 선택 기준 |
 | --- | --- | --- |
-| Xenia | **[v1.5 통합 검수판](https://github.com/slimshadykor-cmd/condemned-korean-patch-/archive/refs/heads/v1.5.zip)** | 보고서 읽기 대기와 최신 문구 수정 포함 |
+| Xenia | **[v1.5 통합 검수판](https://github.com/slimshadykor-cmd/condemned-korean-patch-/releases/download/v1.5/Condemned_v1.5.zip)** | 보고서 읽기 대기와 최신 문구 수정 포함 |
 | Xbox 360 실기 또는 기존 버전 이용자 | **[v1.3 이전 공개판](https://github.com/slimshadykor-cmd/condemned-korean-patch-/releases/download/v1.3/Condemned_v1.3.zip)** | 설치기에서 Xbox 360 실기용 또는 Xenia용 선택 |
+
+[v1.5 릴리스 안내](https://github.com/slimshadykor-cmd/condemned-korean-patch-/releases/tag/v1.5) · [ZIP SHA-256](https://github.com/slimshadykor-cmd/condemned-korean-patch-/releases/download/v1.5/SHA256SUMS_v1.5.txt)
+
+릴리스의 **Condemned_v1.5.zip**을 받으세요. GitHub가 자동으로 생성하는 Source code는 설치용이 아닙니다.
 
 **v1.5는 Xenia용입니다.** 게임 실행 파일에 대기 기능을 통합했으므로 Xbox 360 실기 등 다른 환경에서는 실행되지 않을 수 있습니다. 별도의 Xenia 설정 파일이나 패치 TOML은 생성하지 않습니다.
 
